@@ -15,7 +15,7 @@ class TensionesView(ttk.Frame):
         top_frame = ttk.Frame(self, style="Card.TFrame", padding=15)
         top_frame.pack(side=tk.TOP, fill=tk.X, padx=15, pady=15)
         
-        lbl_titulo = tk.Label(top_frame, text="Historial General de Tensiones", font=("Segoe UI", 18, "bold"), bg=top_frame.cget("background"))
+        lbl_titulo = tk.Label(top_frame, text="Historial General de Tensiones", font=("Segoe UI", 18, "bold"))
         lbl_titulo.pack(side=tk.LEFT, padx=(0, 20))
         
         ttk.Button(top_frame, text="✚ Añadir Tensión", command=lambda: self.controller.open_tension_form(self.current_paciente_id_combo())).pack(side=tk.LEFT, padx=5)
